@@ -1,0 +1,32 @@
+{
+  "name": "US · GATS trade monthly",
+  "hosts": [
+    "api.census.gov",
+    "api.fas.usda.gov"
+  ],
+  "credentials": [
+    "USDA_API_KEY",
+    "USDA_GATS_API_KEY",
+    "US_CENSUS_API_KEY"
+  ],
+  "steps": [
+    {
+      "name": "us_gats_trade_monthly",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "USDA_API_KEY",
+        "USDA_GATS_API_KEY",
+        "US_CENSUS_API_KEY"
+      ],
+      "outputs": {
+        "datasets": [
+          "US_GATS_TRADE_MONTHLY.csv",
+          "US_GATS_TRADE_MONTHLY_BY_GROUP.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
